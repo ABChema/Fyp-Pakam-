@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PakAM</string>
+    <string name="facebook_app_id">24172347932372634</string>
+    <string name="fb_login_protocol_scheme">fb 24172347932372634</string>
+    <string name="facebook_client_token">9e54212fd9fc46a715781463e0e8031a</string>
+
+
+</resources>

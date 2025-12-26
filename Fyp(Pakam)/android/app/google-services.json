@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "1075603686923",
+    "project_id": "pakam-auth",
+    "storage_bucket": "pakam-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075603686923:android:e5b8c1652c05d7bda0690e",
+        "android_client_info": {
+          "package_name": "com.example.fyppakam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1075603686923-i6n6lmutkbq1cno5dq6vderdug14i5d6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fyppakam",
+            "certificate_hash": "3b0aeca3f89100e0e1ae8faa10aeec4809f606f7"
+          }
+        },
+        {
+          "client_id": "1075603686923-u8j3ehq706akisp823201a08ielfm314.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fyppakam",
+            "certificate_hash": "9e60bcb7a25e57f67ffd9f9d239092eb24757d10"
+          }
+        },
+        {
+          "client_id": "1075603686923-s9l520bphlpka7r54fe3n3ecos2dqc7q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbGNe3evQz97Vu8FVmxqwyY-dSsgco2FY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1075603686923-s9l520bphlpka7r54fe3n3ecos2dqc7q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1075603686923-tdhnatjen4v1qecld5b4u56ljd0he8pt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fyppakam"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
